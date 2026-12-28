@@ -1,6 +1,6 @@
 #include "matrix.h"
 #include <stdlib.h>
-
+//1
 float* matrixTranspose(float* matrix, int rows, int cols) {
     if (matrix == NULL || rows <= 0 || cols <= 0) {
         return NULL;
